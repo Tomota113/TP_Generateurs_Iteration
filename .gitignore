@@ -1,0 +1,9 @@
+# Fichier de données généré par la Partie 0 du notebook (~200 Mo)
+massive_transactions.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
