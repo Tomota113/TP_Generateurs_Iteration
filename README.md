@@ -30,7 +30,6 @@ Exécuter toutes les cellules (environ 2 minutes). La Partie 0 génère
 TP_Generateurs_Iteration/
 ├── TP_Generateurs_Iteration.ipynb      # solution du TP (Parties 0 à 4), déjà exécutée
 ├── rapport.md                          # Partie 5 : réponses aux questions d'analyse
-├── cours_iterateurs_generateurs.ipynb  # rappel de cours : iter, next, yield, classes
 ├── requirements.txt
 └── README.md
 ```
